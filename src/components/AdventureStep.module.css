@@ -1,0 +1,178 @@
+.wrapper {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 2rem 1.75rem;
+  backdrop-filter: blur(8px);
+  color: #f0f0f0;
+}
+
+/* Narrative prose at top — story-like styling */
+.narrative {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.7;
+  margin: 0 0 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+
+.narrative::before {
+  content: '"';
+  font-size: 2.5rem;
+  color: rgba(255, 213, 61, 0.3);
+  position: absolute;
+  top: -0.5rem;
+  left: -0.25rem;
+  font-style: normal;
+  line-height: 1;
+}
+
+.questionBlock {
+  margin-bottom: 1.25rem;
+}
+
+.prompt {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.3rem;
+  line-height: 1.3;
+}
+
+.multiHint {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.1rem;
+}
+
+/* Single-choice button */
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: left;
+  padding: 0.9rem 1.1rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  color: #f0f0f0;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.choice:hover {
+  background: rgba(255, 255, 255, 0.13);
+  border-color: rgba(255, 213, 61, 0.5);
+  transform: translateX(3px);
+}
+
+/* Multi-select toggle overrides */
+.toggle {
+  justify-content: flex-start;
+}
+
+.toggle:hover {
+  transform: none;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.toggleActive {
+  background: rgba(233, 69, 96, 0.15) !important;
+  border-color: #e94560 !important;
+}
+
+.choiceEmoji {
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.choiceLabel {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.97rem;
+}
+
+.arrow {
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 1rem;
+  transition: transform 0.15s, color 0.15s;
+  margin-left: auto;
+}
+
+.choice:hover .arrow {
+  transform: translateX(4px);
+  color: #ffd93d;
+}
+
+.checkmark {
+  margin-left: auto;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #e94560;
+  flex-shrink: 0;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.toggleActive .checkmark {
+  border-color: #e94560;
+  background: rgba(233, 69, 96, 0.25);
+}
+
+/* Confirm CTA for multi-select */
+.cta {
+  width: 100%;
+  background: linear-gradient(135deg, #e94560, #c23b7a);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 0.85rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s, opacity 0.15s;
+  box-shadow: 0 4px 20px rgba(233, 69, 96, 0.4);
+  margin-bottom: 0.75rem;
+}
+
+.cta:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(233, 69, 96, 0.5);
+}
+
+.cta:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.back {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0;
+  display: block;
+  transition: color 0.15s;
+}
+
+.back:hover {
+  color: rgba(255, 255, 255, 0.75);
+}
